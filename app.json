@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Oyun Abisi Animasyon",
+    "slug": "oyunabisirezervasyon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/favico.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/yataylogo.png",
+      "backgroundColor": "#FAF8F5",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.oyunabisianimasyon.rezervasyon"
+    },
+    "android": {
+      "package": "com.oyunabisianimasyon.rezervasyon"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "17d763e3-b59d-4da4-8129-c54f1f8ba171"
+      }
+    }
+  }
+}
